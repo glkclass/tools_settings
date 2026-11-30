@@ -1,0 +1,9 @@
+{
+	"extensions":
+	[
+		"xci",
+		"list",
+		"ld",
+		"verible_lint",
+	],
+}
